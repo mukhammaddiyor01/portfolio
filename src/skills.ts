@@ -8,6 +8,7 @@ export const skillGroups: readonly SkillGroup[] = [
     "title": "Full-Stack",
     "items": [
       "JavaScript",
+      "Java",
       "TypeScript",
       "Python",
       "React",
@@ -66,7 +67,9 @@ export const skillGroups: readonly SkillGroup[] = [
       "PDF extraction",
       "Semantic retrieval",
       "Context management",
-      "Source validation"
+      "Source validation",
+      "Object detection",
+      "Pose estimation"
     ]
   },
   {
@@ -108,6 +111,7 @@ export const skillGroups: readonly SkillGroup[] = [
       "NVM",
       "Figma",
       "MongoDB Compass",
+      "pgAdmin",
       "pytest",
       "unittest",
       "Jest",
