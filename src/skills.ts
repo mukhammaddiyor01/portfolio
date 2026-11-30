@@ -31,6 +31,13 @@ export const skillGroups: readonly SkillGroup[] = [
     ]
   },
   {
+    "title": "Mobile",
+    "items": [
+      "React Native",
+      "Expo"
+    ]
+  },
+  {
     "title": "DevOps",
     "items": [
       "Linux (Ubuntu)",
