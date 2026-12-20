@@ -8,7 +8,6 @@ export const skillGroups: readonly SkillGroup[] = [
     "title": "Full-Stack",
     "items": [
       "JavaScript",
-      "Java",
       "TypeScript",
       "Python",
       "React",
